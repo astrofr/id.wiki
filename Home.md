@@ -1,1 +1,1 @@
-Welcome to the id wiki!
+# Bienvenue sur AstroFR, le wiki astronomique !
